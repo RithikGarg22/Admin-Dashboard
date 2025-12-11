@@ -1,0 +1,20 @@
+/* UserManagement Component Styles */
+
+.user-management-container {
+  padding: 20px;
+}
+
+.user-table-row:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+  cursor: pointer;
+}
+
+.user-status-chip {
+  font-weight: 500;
+}
+
+.user-activity-indicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
